@@ -11,3 +11,8 @@ It is the area where numbers appear when you click buttons ; Expressions are sho
 # Entry widget
 An Entry widget is a single-line text box in tkinter used for input and display of text
 
+# Equal Button
+The Equal button is used to evaluate the mathematical expression entered by the user and display the result.
+
+# Clear Button
+Clear button is used to erase the entire expression entered by the user and reset the calculator state.
