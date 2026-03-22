@@ -70,6 +70,26 @@ btn9.pack()
 btn0 = tk.Button(root, text="0", width=10, height=2, command=lambda: press(0))
 btn0.pack()
 
+#------------------------------------------------------------------------------------------------
+# Operator Buttons
+btn_add = tk.Button(root, text="+", width=10, height=2, command=lambda: press("+"))
+btn_add.pack()
+
+btn_sub = tk.Button(root, text="-", width=10, height=2, command=lambda: press("-"))
+btn_sub.pack()
+
+btn_mul = tk.Button(root, text="*", width=10, height=2, command=lambda: press("*"))
+btn_mul.pack()
+
+btn_div = tk.Button(root, text="/", width=10, height=2, command=lambda: press("/"))
+btn_div.pack()
+
+# ---------------------------------------------------------------------------------------------------------
+# Equal Button
+
+
+
+
 # ******************************************************************************************************************************************************
 # Run the window
 root.mainloop()
