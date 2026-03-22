@@ -16,3 +16,6 @@ The Equal button is used to evaluate the mathematical expression entered by the 
 
 # Clear Button
 Clear button is used to erase the entire expression entered by the user and reset the calculator state.
+
+# Error Handling 
+Managing and Controlling errors in a program so that it does not crash and behaves properly
